@@ -1,0 +1,7 @@
+{
+  "name": "roomie-rotate-express",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node src/server.js", "seed": "node scripts/seed.js", "build": "node --check netlify/functions/api.js" },
+  "dependencies": { "express": "^5.1.0", "mongodb": "^6.20.0", "cors": "^2.8.5", "dotenv": "^16.6.1", "serverless-http": "^3.2.0" }
+}
